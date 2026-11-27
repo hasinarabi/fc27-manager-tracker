@@ -3,11 +3,11 @@
 Tracking my Manager Career mode save—squad depth, transfer windows, youth academy prospects, and season-by-season results.
 
 ## Current Save Overview
-- **Club:** [Club Name]
-- **Current Season:** Season 1 (2026/27)
-- **Formation:** 4-3-3 Holding (or your formation)
-- **Transfer Budget:** €0M
-- **Main Objective:** [e.g., Top 4 finish / Win domestic cup / Rebuild with youth]
+- **Club:** [Barcelona]
+- **Current Season:** Season 2 (2027/28)
+- **Formation:** 4-3-3 Attacking
+- **Transfer Budget:** €300M
+- **Main Objective:** Win the treble
 
 ## First-Team Squad & Depth
 | Pos | Player | Age | OVR | POT | Role / Status |
