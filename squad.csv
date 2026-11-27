@@ -1,5 +1,21 @@
-name,pos,age,ovr,pot,role
-Lamine Yamal,RW,19,86,94,Starter
-Pedri,CM,23,88,92,Starter
-Kobbie Mainoo,CDM,21,81,88,Starter
-Endrick,ST,20,82,91,Key Prospect
+no,pos,name,ovr,role
+12,GK,G. Donnarumma,90,Important
+13,GK,B. Roy,52,Sporadic
+35,LB,G. Martin,74,Sporadic
+21,LB,N. Mendes,90,Important
+5,CB,I. Konaté,87,Important
+23,CB,W. Saliba,90,Crucial
+4,CB,R. Araujo,86,Important
+20,CB,P. Cubarsí,86,Important
+2,RB,A. Hakimi,90,Crucial
+11,LM,Raphinha,91,Crucial
+22,CM,Vitinha,92,Crucial
+6,CM,P. Gavi,88,Rotation
+7,CAM,J. Bellingham,93,Crucial
+26,CAM,F. Wirtz,91,Crucial
+8,CAM,A. Scott,77,Sporadic
+-,CAM,Fermín (Loan - Chelsea),84,Sporadic
+19,RM,A. Güler,83,Rotation
+10,RM,Lamine Yamal,94,Crucial
+9,ST,K. Mbappé,94,Crucial
+27,ST,E. Haaland,92,Crucial
