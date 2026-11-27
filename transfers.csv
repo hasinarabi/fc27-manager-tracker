@@ -1,5 +1,11 @@
-player,pos,type,club,fee
-Lamine Yamal,RW,IN,FC Barcelona,85.0
-Endrick,ST,IN,Real Madrid,45.0
-Casemiro,CDM,OUT,Al-Nassr,22.5
-Jadon Sancho,LW,OUT,Chelsea,28.0
+date,player,pos,type,club,fee
+13/01,Marc-André ter Stegen,GK,OUT,AS Monaco,16.0
+08/01,Gianluigi Donnarumma,GK,IN,Paris Saint-Germain,145.2
+01/01,Alex Scott,CAM,IN,Newcastle United,19.3
+18/12,Joan García,GK,OUT,Newcastle United,150.1
+11/12,Alejandro Balde,LB,OUT,FC Bayern München,95.6
+31/08,Ander Astralaga,GK,OUT,SC Heerenveen,1.8
+29/08,Áron Yaakobishvili,GK,OUT,Stade de Reims,3.3
+11/08,Marc Casadó,CDM,OUT,Lazio,35.7
+09/08,Ibrahima Konaté,CB,IN,Arsenal,113.7
+29/07,Ansu Fati,LW,OUT,Brighton & Hove Albion,28.6
